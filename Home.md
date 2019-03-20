@@ -3,8 +3,8 @@ Welcome to the Freebnb wiki!
 # Freebnb Design Documents
 
 Freebnb Live
-* MVP list
+* [MVP List](https://github.com/mrkvncnt/Freebnb/wiki/MVP-List)
 * Schema
 * Sample State
-* Frontend routes and components
-* Backend routes
+* Frontend Routes and Components
+* Backend Routes
