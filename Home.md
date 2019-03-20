@@ -1,3 +1,3 @@
 Welcome to the Freebnb wiki!
 
-## Freebnb Design Documents
+#### Freebnb Design Documents
