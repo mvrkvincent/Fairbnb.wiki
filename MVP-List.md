@@ -1,11 +1,10 @@
-MVP List
 Freebnb, a clone of Airbnb, is a travel accommodation application that allows users to host travelers or book a space free of charge.
 
-### 1. Hosting on Heroku - 03.25.2019 : 0.5 days
+#### 1. Hosting on Heroku - 03.25.2019 : 0.5 days
 ### 2. Account Creation, Login, & Guest/Demo Login - 03.26.2019 : 2 days
 * Users can create an account, sign in, and sign out
 * Users can sign in and tour the site through a demo
-* Users are unable to use certain features without signing in (host/book a space)
+* Users are unable to use certain features without signing in (book/host a space)
 ### 3. Spaces - 03.28.2019 : 2.5 days
 * Users can view space listings
 * Space listings display photographs and amenity details 
