@@ -1,9 +1,9 @@
-Welcome to the Freebnb wiki!
+Welcome to the Fairbnb wiki!
 
-# Freebnb Design Documents
+# Fairbnb Design Documents
 
-Freebnb Live
-* [MVP List](https://github.com/mrkvncnt/Freebnb/wiki/MVP-List)
+Fairbnb Live
+* [MVP List](https://github.com/mrkvncnt/Fairbnb/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend Routes and Components
