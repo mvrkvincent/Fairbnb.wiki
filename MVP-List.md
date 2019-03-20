@@ -21,8 +21,8 @@ Freebnb, a clone of Airbnb, is a travel accommodation application that allows us
 
 ***
  
-### 7. Profiles - 04.04.2019 : 1 day
-* Signed in users have a personal profile
+### 7. Messaging - 04.04.2019 : 1 day
+* Signed in users can communicate in app
 
 ***
 
