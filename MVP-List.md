@@ -1,4 +1,4 @@
-Freebnb, a clone of Airbnb, is a travel accommodation application that allows users to host travelers or book a space free of charge.
+Fairbnb, a clone of Airbnb, is a travel accommodation application that allows users to host travelers or book a space free of charge.
 
 ### 1. Hosting on Heroku - 03.25.2019 : 0.5 days
 ### 2. Account Creation, Login, & Guest/Demo Login - 03.26.2019 : 2 days
