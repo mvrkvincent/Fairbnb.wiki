@@ -49,8 +49,8 @@ column_name | data_type | details
 `total_rate` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* `spot_id` points to `spot_id`
-* `guest_id` points to `user_id`
+* `spot_id` points to `spot`
+* `guest_id` points to `user`
 
 ## `reviews`
 column_name | data_type | details
@@ -63,8 +63,8 @@ column_name | data_type | details
 `rating` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* `spot_id` points to `spot_id`
-* `guest_id` points to `user_id`
+* `spot_id` points to `spot`
+* `guest_id` points to `user`
 
 ## `amenities`
 column_name | data_type | details
@@ -82,7 +82,7 @@ column_name | data_type | details
 `body` | text | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* `host_id` points to `user_id`
-* `guest_id` points to `user_id`
+* `host_id` points to `user`
+* `guest_id` points to `user`
 
 
