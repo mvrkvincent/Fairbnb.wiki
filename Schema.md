@@ -11,6 +11,8 @@ column_name | data_type | details
 `session_token` | integer | not null, index, unique
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* index on `email` unique: true
+* index on `session_token` unique: true
 
 ## `spots`
 column_name | data_type | details
@@ -25,11 +27,15 @@ column_name | data_type | details
 `amenities` | string |
 `img_url` | string |
 `description` | text | 
+`city` | string | not null, index
 `address` | string | not null, index, unique
 `lat` | decimal | not null
 `lng` | decimal | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* `host_id` points to `user`
+* index on `city`
+* index on `address` unique: true
 
 ## `bookings`
 column_name | data_type | details
@@ -43,6 +49,8 @@ column_name | data_type | details
 `total_rate` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* `spot_id` points to `spot_id`
+* `guest_id` points to `user_id`
 
 ## `reviews`
 column_name | data_type | details
@@ -55,6 +63,8 @@ column_name | data_type | details
 `rating` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* `spot_id` points to `spot_id`
+* `guest_id` points to `user_id`
 
 ## `amenities`
 column_name | data_type | details
@@ -72,5 +82,7 @@ column_name | data_type | details
 `body` | text | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* `host_id` points to `user_id`
+* `guest_id` points to `user_id`
 
 
