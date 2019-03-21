@@ -2,7 +2,7 @@ Welcome to the Fairbnb wiki!
 
 # Fairbnb Design Documents
 
-Fairbnb Live
+~~Fairbnb Live~~
 * [MVP List](https://github.com/mrkvncnt/Fairbnb/wiki/MVP-List)
 * [Schema](https://github.com/mrkvncnt/Fairbnb/wiki/Schema) 
 * Sample State
