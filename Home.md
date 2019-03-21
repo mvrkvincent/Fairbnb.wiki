@@ -4,7 +4,7 @@ Welcome to the Fairbnb wiki!
 
 Fairbnb Live
 * [MVP List](https://github.com/mrkvncnt/Fairbnb/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/mrkvncnt/Fairbnb/wiki/Schema) 
 * Sample State
 * Frontend Routes and Components
 * Backend Routes
