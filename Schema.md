@@ -2,14 +2,14 @@
 
 column_name | data_type | details
 --- | --- | ---
-id | `renders` | **nicely**
-email | 2 | 3
-fname | |
-lname | |
-password_digest | 2 | 3
-session_token | |
-created_at | |
-updated_at | |
+`id` | integer | 
+`email` | string | null
+`fname` | string |
+`lname` | string |
+`password_digest` | integer | 3
+`session_token` | integer |
+`created_at` | datetime |
+`updated_at` | datetime |
 
 ## `spots`
 column_name | data_type | details
