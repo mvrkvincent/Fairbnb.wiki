@@ -76,7 +76,6 @@ column_name | data_type | details
 `id` | integer | not null, primary key
 `spot_id` | integer | not null, foreign key
 `guest_id` | integer | not null, foreign key
-`title` | string | not null
 `body` | text | not null
 `rating` | integer | not null
 `created_at` | datetime | not null
