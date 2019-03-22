@@ -1,4 +1,4 @@
-```
+```javascript
 {
   entities: {
     users: {
@@ -22,7 +22,7 @@
         fname: 'Jerry'
         lname: 'Gergich'
         img_url: 'http://host.com/fairbnb/users/3'
-      },
+      }
     },
     spots: {
       42: {
@@ -46,7 +46,7 @@
         num_guests: 1   
         num_beds: 0
         num_baths: 1
-      },
+      }
     },
     amenities: {      
       1: {
@@ -64,7 +64,7 @@
       4: {
         id: 4
         type: 'tv' 
-      },  
+      }  
     },
     bookings: {
       1218: {
@@ -86,7 +86,7 @@
         check_out: 2019-04-05T16:12:15+05:00
         num_guests: 4
         total_rate: 10
-      },
+      }
     },
     Reviews: {
       4445: {
@@ -102,7 +102,7 @@
         guest_id: 210
         body: 'The bed was too soft AND too hard. Sad.'
         rating: 1
-      },
+      }
     },
     photos: {      
       128: {
@@ -114,7 +114,7 @@
         id: 287
         spot_id: 100
         img_url: 'http://host.com/fairbnb/spots/287'
-      },
+      }
     },
     messages: {
       10987: {
@@ -134,8 +134,8 @@
         booking_id: 45
         sender_id: 12
         body: '...'
-      },
-    },
+      }
+    }
   },
   ui: {
     loading: true/false
@@ -145,7 +145,7 @@
     auth: [invalid email/password],
     booking: [please select a check-out date],
     reviews: [reviews require ratings]
-  }
+  },
   session: {
     currentUser: 45
   }
