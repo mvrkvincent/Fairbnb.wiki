@@ -25,8 +25,8 @@
       }
     },
     spots: {
-      42: {
-        id: 42,
+      1: {
+        id: 1,
         name: 'Lakeside Highrise', 
         type: 'Apartment',
         description: 'Steps from beer, bbq, and breakfast tacos',
@@ -36,8 +36,8 @@
         num_beds: 2,
         num_baths: 1
       },
-      102: {
-        id: 102,
+      2: {
+        id: 2,
         name: 'Bushwick Couch',   
         type: 'Couch',
         description: 'Its a couch. In Bushwick!',
@@ -71,8 +71,8 @@
       }  
     },
     bookings: {
-      1218: {
-        id: 1218,
+      1: {
+        id: 1,
         spot_id: 102,
         guest_id: 2,
         host_id: 56,
@@ -81,8 +81,8 @@
         num_guests: 1,
         total_rate: 382
       },
-      1220: {
-        id: 1220,
+      2: {
+        id: 2,
         spot_id: 26,
         guest_id: 210,
         host_id: 45,
@@ -93,17 +93,17 @@
       }
     },
     Reviews: {
-      4445: {
-        id: 4445,
-        spot_id: 102,
-        guest_id: 29,
-        body: 'Completely as advertised. It was definitely a couch in Bushwick!',
+      1: {
+        id: 1,
+        spot_id: 2,
+        guest_id: 1,
+        body: 'Completely as advertised. It was definitely a couch located in Bushwick',
         rating: 4
       },
-      5792: {
+      2: {
         id: 5792,
-        spot_id: 26,
-        guest_id: 210,
+        spot_id: 1,
+        guest_id: 2,
         body: 'The bed was too soft and too hard. Sad.',
         rating: 1
       }
