@@ -43,6 +43,7 @@ column_name | data_type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 `type` | string | not null
+`img_url` | string | not null
 
 ## `booking_features`
 column_name | data_type | details
