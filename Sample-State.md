@@ -124,20 +124,20 @@
       10987: {
         id: 10987,
         booking_id: 45,
-        sender: 12,
+        sender_id: 3,
         body: 'I cant find the key, are you sure its under the mat?'
       },
       11789: {
         id: 11789,
-        booking_id: 12,
-        sender_id: 45,
+        booking_id: 45,
+        sender_id: 2,
         body: 'No, not the mat. The cat'
       },
       12458: {
         id: 12458,
         booking_id: 45,
-        sender_id: 12,
-        body: '...'
+        sender_id: 3,
+        body: 'oh...'
       }
     }
   },
