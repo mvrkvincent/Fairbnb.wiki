@@ -72,8 +72,8 @@
         spot_id: 102,
         guest_id: 2,
         host_id: 56,
-        check_in: 2019-02-04T09:00:00+05:00,
-        check_out: 2019-04-26T16:00:00+05:00,
+        check_in: '2019-02-04T09:00:00+05:00',
+        check_out: '2019-04-26T16:00:00+05:00',
         num_guests: 1,
         total_rate: 382
       },
@@ -82,8 +82,8 @@
         spot_id: 26,
         guest_id: 210,
         host_id: 45,
-        check_in: 2019-03-25T13:30:00+05:00,
-        check_out: 2019-04-05T16:12:15+05:00,
+        check_in: '2019-03-25T13:30:00+05:00',
+        check_out: '2019-04-05T16:12:15+05:00',
         num_guests: 4,
         total_rate: 10
       }
@@ -93,7 +93,7 @@
         id: 4445,
         spot_id: 102,
         guest_id: 29,
-        body: "Completely as advertised. It was definitely a couch in Bushwick!",
+        body: 'Completely as advertised. It was definitely a couch in Bushwick!',
         rating: 4
       },
       5792: {
@@ -108,12 +108,12 @@
       128: {
         id: 128,
         spot_id: 19,
-        img_url: "http://host.com/fairbnb/spots/128"
+        img_url: 'http://host.com/fairbnb/spots/128'
       },
       287: {
         id: 287,
         spot_id: 100,
-        img_url: "http://host.com/fairbnb/spots/287"
+        img_url: 'http://host.com/fairbnb/spots/287'
       }
     },
     messages: {
@@ -121,19 +121,19 @@
         id: 10987,
         booking_id: 45,
         sender: 12,
-        body: "I cant find the key, are you sure it's under the mat?"
+        body: 'I cant find the key, are you sure it's under the mat?'
       },
       11789: {
         id: 11789,
         booking_id: 12,
         sender_id: 45,
-        body: "No, not the mat. The cat"
+        body: 'No, not the mat. The cat'
       },
       12458: {
         id: 12458,
         booking_id: 45,
         sender_id: 12,
-        body: "..."
+        body: '...'
       }
     }
   },
