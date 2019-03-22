@@ -51,19 +51,23 @@
     amenities: {      
       1: {
         id: 1,
-        type: 'wifi'
+        type: 'wifi',
+        img_url: 'http://host.com/fairbnb/amenities/1'
       },
       2: {
         id: 2,
         type: 'kitchen'
+        img_url: 'http://host.com/fairbnb/amenities/2'
       },
       3: {
         id: 3,
         type: 'laundry'
+        img_url: 'http://host.com/fairbnb/amenities/3'
       },
       4: {
         id: 4,
         type: 'tv'
+        img_url: 'http://host.com/fairbnb/amenities/4'
       }  
     },
     bookings: {
