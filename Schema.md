@@ -69,7 +69,7 @@ column_name | data_type | details
 `updated_at` | datetime | not null
 * `spot_id` points to `spot`
 * `guest_id` points to `user`
-
+* `host_id` points to `user`
 
 ## `reviews`
 column_name | data_type | details
