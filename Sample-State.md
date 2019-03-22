@@ -101,7 +101,7 @@
         rating: 4
       },
       2: {
-        id: 5792,
+        id: 2,
         spot_id: 1,
         guest_id: 2,
         body: 'The bed was too soft and too hard. Sad.',
