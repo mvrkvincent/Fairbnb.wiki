@@ -93,14 +93,14 @@
         id: 4445
         spot_id: 102
         guest_id: 29
-        body: 'Completely as advertised. It was definitely a couch in Bushwick'
+        body: "Completely as advertised. It was definitely a couch in Bushwick!"
         rating: 4
       },
       5792: {
         id: 5792
         spot_id: 26
         guest_id: 210
-        body: 'The bed was too soft and too hard. Sad.'
+        body: "The bed was too soft and too hard. Sad."
         rating: 1
       }
     },
@@ -121,7 +121,7 @@
         id: 10987
         booking_id: 45
         sender: 12
-        body: "I cant find the key, are you sure it's under the mat?"
+        body: 'I cant find the key, are you sure it's under the mat?'
       },
       11789: {
         id: 11789
