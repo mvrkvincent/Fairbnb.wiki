@@ -59,6 +59,7 @@ column_name | data_type | details
 `id` | integer | not null, primary key
 `spot_id` | integer | not null, foreign key
 `guest_id` | integer | not null, foreign key
+`host_id` | integer | not null, foreign key
 `check_in` | datetime | not null
 `check_out` | datetime | not null
 `num_guests` | integer | not null
@@ -97,12 +98,12 @@ column_name | data_type | details
 column_name | data_type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-`host_id` | integer | not null, foreign key
-`guest_id` | integer | not null, foreign key
+`booking_id` | integer | not null, foreign key
+`sender_id` | integer | not null, foreign key
 `body` | text | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* `host_id` points to `user`
-* `guest_id` points to `user`
+* `booking_id` points to `booking`
+* `sender_id` points to `user`
 
 
