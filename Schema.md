@@ -21,6 +21,7 @@ column_name | data_type | details
 `id` | integer | not null, primary key
 `host_id` | integer | not null, foreign key
 `name` | string | not null
+`type` | string | not null
 `rate` | integer | not null
 `num_guests` | integer | not null
 `num_beds` | integer | not null
