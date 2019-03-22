@@ -63,7 +63,7 @@
       },
       4: {
         id: 4
-        type: 'tv' 
+        type: 'tv'
       }  
     },
     bookings: {
