@@ -97,7 +97,7 @@
         id: 1,
         spot_id: 2,
         guest_id: 1,
-        body: 'Completely as advertised. It was definitely a couch located in Bushwick',
+        body: 'Just as advertised. A couch located in Bushwick',
         rating: 4
       },
       2: {
