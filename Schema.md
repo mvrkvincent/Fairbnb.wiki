@@ -14,6 +14,7 @@ column_name | data_type | details
 * index on `email` unique: true
 * index on `session_token` unique: true
 
+
 ## `spots`
 column_name | data_type | details
 --- | --- | ---
@@ -22,9 +23,8 @@ column_name | data_type | details
 `name` | string | not null
 `rate` | integer | not null
 `num_guests` | integer | not null
-`bedrooms` | integer | not null
-`bathrooms` | integer | not null
-`amenities` | string |
+`num_beds` | integer | not null
+`num_baths` | integer | not null
 `img_url` | string |
 `description` | text | 
 `city` | string | not null, index
@@ -37,6 +37,21 @@ column_name | data_type | details
 * index on `city`
 * index on `address` unique: true
 
+## `amenities`
+column_name | data_type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`type` | string | not null
+
+## `booking_features`
+column_name | data_type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`spot_id` | integer | not null, foreign key
+`amenity_id` | integer | not null, foreign key
+* `spot_id` points to `spot`
+* `amenity_id` points to `amenity`
+
 ## `bookings`
 column_name | data_type | details
 --- | --- | ---
@@ -47,10 +62,12 @@ column_name | data_type | details
 `end_date` | date | not null
 `num_guests` | integer | not null
 `total_rate` | integer | not null
+`status` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * `spot_id` points to `spot`
 * `guest_id` points to `user`
+
 
 ## `reviews`
 column_name | data_type | details
@@ -66,11 +83,14 @@ column_name | data_type | details
 * `spot_id` points to `spot`
 * `guest_id` points to `user`
 
-## `amenities`
+
+## `photos`
 column_name | data_type | details
 --- | --- | ---
 `id` | integer | not null, primary key
-`type` | string | not null
+`spot_id` | string | not null
+`img_url` | string | not null
+* `spot_id` points to `spot`
 
 
 ## `messages`
