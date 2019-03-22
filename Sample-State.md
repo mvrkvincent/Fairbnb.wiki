@@ -93,14 +93,14 @@
         id: 4445
         spot_id: 102
         guest_id: 29
-        body: '100% as advertised. It was definitely a couch in Bushwick'
+        body: 'Completely as advertised. It was definitely a couch in Bushwick'
         rating: 4
       },
       5792: {
         id: 5792
         spot_id: 26
         guest_id: 210
-        body: 'The bed was too soft AND too hard. Sad.'
+        body: 'The bed was too soft and too hard. Sad.'
         rating: 1
       }
     },
