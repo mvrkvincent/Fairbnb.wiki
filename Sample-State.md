@@ -1,6 +1,6 @@
 ```javascript
 {
-{ test
+   { test
 
 
 }
