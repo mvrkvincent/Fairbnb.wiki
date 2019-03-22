@@ -41,8 +41,7 @@
         name: 'Bushwick Couch'   
         type: 'Couch'
         description: 'It's a couch. In Bushwick'
-        city: 'Brooklyn'
-rate: 4
+        city: 'Brooklyn'rate: 4
 num_guests: 1   
 num_beds: 0
 num_baths: 1
