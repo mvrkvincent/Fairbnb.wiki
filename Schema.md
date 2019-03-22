@@ -92,6 +92,8 @@ column_name | data_type | details
 `id` | integer | not null, primary key
 `spot_id` | string | not null
 `img_url` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 * `spot_id` points to `spot`
 
 
