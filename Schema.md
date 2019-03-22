@@ -59,8 +59,8 @@ column_name | data_type | details
 `id` | integer | not null, primary key
 `spot_id` | integer | not null, foreign key
 `guest_id` | integer | not null, foreign key
-`start_date` | date | not null
-`end_date` | date | not null
+`start_date` | datetime | not null
+`end_date` | datetime | not null
 `num_guests` | integer | not null
 `total_rate` | integer | not null
 `status` | string | not null
