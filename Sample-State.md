@@ -93,7 +93,7 @@
         id: 4445,
         spot_id: 102,
         guest_id: 29,
-        body: 'Completely as advertised. It was definitely a couch in Bushwick!',
+        body: "Completely as advertised. It was definitely a couch in Bushwick!",
         rating: 4
       },
       5792: {
