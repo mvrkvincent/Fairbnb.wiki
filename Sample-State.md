@@ -40,7 +40,7 @@
         id: 102,
         name: 'Bushwick Couch',   
         type: 'Couch',
-        description: 'It's a couch',
+        description: 'Its a couch. In Bushwick!',
         city: 'Brooklyn',
         rate: 4,
         num_guests: 1,   
