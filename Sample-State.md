@@ -121,7 +121,7 @@
         id: 10987,
         booking_id: 45,
         sender: 12,
-        body: 'I cant find the key, are you sure it's under the mat...'
+        body: 'I cant find the key, are you sure it's under the mat'
       },
       11789: {
         id: 11789,
@@ -133,7 +133,7 @@
         id: 12458,
         booking_id: 45,
         sender_id: 12,
-        body: '...'
+        body: 'ummmmmm'
       }
     }
   },
