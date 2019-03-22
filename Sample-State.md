@@ -73,8 +73,8 @@
     bookings: {
       1: {
         id: 1,
-        spot_id: 102,
-        guest_id: 2,
+        spot_id: 2,
+        guest_id: 1,
         host_id: 56,
         check_in: '2019-02-04T09:00:00+05:00',
         check_out: '2019-04-26T16:00:00+05:00',
@@ -83,8 +83,8 @@
       },
       2: {
         id: 2,
-        spot_id: 26,
-        guest_id: 210,
+        spot_id: 1,
+        guest_id: 2,
         host_id: 45,
         check_in: '2019-03-25T13:30:00+05:00',
         check_out: '2019-04-05T16:12:15+05:00',
