@@ -18,10 +18,10 @@
 * `DELETE /api/spots/:id` - remove a spot listing
 
 ## `bookings`
-*`GET /api/bookings` - return bookings (filtered by `current_user`/`spot_id`)
-*`POST /api/spots/:id/bookings` - create a booking for a spot
-*`PATCH /api/bookings/id` - edit a booking
-*`DELETE /api/bookings/:id` - cancel a booking
+* `GET /api/bookings` - return bookings (filtered by `current_user`/`spot_id`)
+* `POST /api/spots/:id/bookings` - create a booking for a spot
+* `PATCH /api/bookings/id` - edit a booking
+* `DELETE /api/bookings/:id` - cancel a booking
 
 ## `reviews`
 * `GET /api/reviews` - return reviews (filtered by `spot_id`)
