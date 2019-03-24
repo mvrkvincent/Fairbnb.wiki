@@ -4,4 +4,5 @@ Components organized as follows:
     * `NavBar`
     * rendered components
     * `Footer`
+
 The following routes will render components (as defined in `App`) between `NavBar` and `Footer`
