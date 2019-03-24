@@ -5,4 +5,4 @@ Components organized as follows:
     * rendered components
     * `Footer`
 
-The following routes will render components (as defined in `App`) between `NavBar` and `Footer`
+The following routes will render components, as defined in `App`, between `NavBar` and `Footer`:
