@@ -1,6 +1,6 @@
 Components organized as follows:
 * `Root`
 ⋅⋅* `APP`
----* `NavBar`
----* rendered components
----* `Footer`
+⋅⋅* `NavBar`
+⋅⋅* rendered components
+⋅⋅* `Footer`
