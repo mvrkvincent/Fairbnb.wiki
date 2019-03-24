@@ -16,7 +16,7 @@ The following routes will render components, as defined in `App`, between `NavBa
   * `ProfileComponent`
 * `/messages`
   * `MessagesIndex`
-    * `MessagesIndexComponent`
+    * `MessagesIndexItem`
 * `/messages/new`
   * `MessageForm`
 * `/spots`
