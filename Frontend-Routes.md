@@ -21,7 +21,7 @@ The following routes will render components, as defined in `App`, between `NavBa
   * `MessageForm`
 * `/spots`
   * `SpotsIndex`
-    * `SpotIndexItem
+    * `SpotIndexItem`
     * `MapComponent`
 * `/spots/:id`
   * `SpotShow`
