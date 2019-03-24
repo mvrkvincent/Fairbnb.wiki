@@ -12,7 +12,7 @@
 
 ## `spots`
 * `GET /api/spots` - return spots (filtered by `data`/`params`)
-* `GET /api/spots` - return spot
+* `GET /api/spots/:id` - return spot
 * `POST /api/spots` - create a spot listing
 * `PATCH /api/spots/:id` - edit a spot listing
 * `DELETE /api/spots/:id` - remove a spot listing
