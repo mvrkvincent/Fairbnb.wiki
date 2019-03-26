@@ -18,7 +18,7 @@
       },
       3: {
         id: 3,
-        email: 'jerrygergich@hotmail.com',
+        email: 'jerrygergich@netscape.net',
         fname: 'Jerry',
         lname: 'Gergich',
         img_url: 'http://host.com/fairbnb/users/3'
