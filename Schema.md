@@ -7,8 +7,8 @@ column_name | data_type | details
 `fname` | string | not null
 `lname` | string | not null
 `img_url` | string |
-`password_digest` | integer | not null
-`session_token` | integer | not null, index, unique
+`password_digest` | string | not null
+`session_token` | string | not null, index, unique
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on `email` unique: true
