@@ -30,8 +30,8 @@ column_name | data_type | details
 `description` | text | 
 `city` | string | not null, index
 `address` | string | not null, index, unique
-`lat` | decimal | not null
-`lng` | decimal | not null
+`lat` | float | not null
+`lng` | float | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * `host_id` points to `user`
