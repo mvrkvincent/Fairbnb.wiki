@@ -8,10 +8,6 @@ Components organized as follows:
 The following routes will render components, as defined in `App`, between `NavBar` and `Footer`:
 * `/`
   * `Landing`
-* `/signup`
-  * `SessionForm`
-* `/signin`
-  * `SessionForm`
 * `/users/:id`
   * `ProfileComponent`
 * `/messages`
