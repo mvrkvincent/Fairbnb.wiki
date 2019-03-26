@@ -34,7 +34,8 @@
         rate: 2,
         num_guests: 4,   
         num_beds: 2,
-        num_baths: 1
+        num_baths: 1,
+        amenity_id: [1,2,3]
       },
       2: {
         id: 2,
@@ -45,7 +46,8 @@
         rate: 4,
         num_guests: 1,   
         num_beds: 0,
-        num_baths: 1
+        num_baths: 1,
+        amenity_id: [1]
       }
     },
     amenities: {      
