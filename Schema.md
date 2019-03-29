@@ -86,7 +86,7 @@ column_name | data_type | details
 * `guest_id` points to `user`
 
 
-## `photos`
+## `images`
 column_name | data_type | details
 --- | --- | ---
 `id` | integer | not null, primary key
